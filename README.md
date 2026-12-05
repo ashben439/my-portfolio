@@ -2,33 +2,32 @@
 
 A small portfolio website about my dog, Brownie.
 
-This is my first website, so I wanted to try something different instead of making a normal portfolio. The idea was to show things from Brownie's point of view, like what he thinks about and what his imaginary portfolio would look like.
+This is my first website, so I wanted to try something different instead of making a normal portfolio. The idea was to show things from Brownie's Imagination, like what he thinks about and what his imaginary portfolio would look like.
 
-It's a simple project, and I'm still learning web development, so there's definitely room for improvement.
+It's a simple project, and I'm still learning web development, so if anything's bad,please cooperate.
 
 ## Website
 
-- Live Demo: [Open Website](YOUR_LIVE_URL)
-- GitHub: [Source Code](YOUR_GITHUB_URL)
+- Live Demo: [Open Website](https://ashben439.github.io/my-portfolio/)
+- GitHub: [Source Code](https://github.com/ashben439/my-portfolio.git)
 
 ## What I used
 
 - HTML
 - CSS
-- JavaScript (if used)
 
 ## What's inside?
 
 - A homepage with a welcome message.
 - A button to open Brownie's portfolio.
 - A separate portfolio page.
-- Images and some fun content about Brownie.
+- Image of my cute little Beluga.
 
 ## Why I made this
 
-I wanted to practise HTML and CSS by making something of my own. I also wanted to experiment with linking pages, adding images and styling different elements.
+I wanted to practise HTML and CSS by making something of my own.
 
-Nothing too serious. Just a fun first project.
+Nothing more. Just a fun first project.
 
 ## Running it
 
@@ -38,9 +37,8 @@ Nothing too serious. Just a fun first project.
 
 ## Made by
 
-Ashben
+Ashben Aji
 
-*Thanks for checking out Brownie's little corner of the internet!* 🐾
  # Reference Image
  Step 1.<img width="866" height="646" alt="swash-2026-12-05_22:52:28_copy" src="https://github.com/user-attachments/assets/5bf4a2a9-2c4f-4b37-81f4-9a846ac7c510" />
  Click that Green button to unlock Brownie's Portfolio.
