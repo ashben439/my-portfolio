@@ -1,26 +1,46 @@
 # Brownie's Portfolio 🐶
 
-A simple portfolio website built using HTML and CSS.
+A small portfolio website about my dog, Brownie.
 
-## About
+This is my first website, so I wanted to try something different instead of making a normal portfolio. The idea was to show things from Brownie's point of view, like what he thinks about and what his imaginary portfolio would look like.
 
-This is my first website, and it's all about my dog, Brownie!
+It's a simple project, and I'm still learning web development, so there's definitely room for improvement.
 
-The idea is to show Brownie's feelings, thoughts, imagination etc.
+## Website
 
-You can check out the website using the demo link. There's also a GitHub repository link if you want to look at the code.
+- Live Demo: [Open Website](YOUR_LIVE_URL)
+- GitHub: [Source Code](YOUR_GITHUB_URL)
 
-There's a button called **"Unlock My Full Potential"** that takes you to Brownie's portfolio. I also added a button featuring a cat image, just for fun!
+## What I used
 
-## Technologies Used
 - HTML
 - CSS
+- JavaScript (if used)
 
-## How to Run
+## What's inside?
+
+- A homepage with a welcome message.
+- A button to open Brownie's portfolio.
+- A separate portfolio page.
+- Images and some fun content about Brownie.
+
+## Why I made this
+
+I wanted to practise HTML and CSS by making something of my own. I also wanted to experiment with linking pages, adding images and styling different elements.
+
+Nothing too serious. Just a fun first project.
+
+## Running it
+
 1. Download or clone this repository.
-2. Open `index.html` in your browser.
-3. Enjoy Brownie's little world!
+2. Open the project folder.
+3. Open `index.html` in your browser.
 
+## Made by
+
+Ashben
+
+*Thanks for checking out Brownie's little corner of the internet!* 🐾
  # Reference Image
  Step 1.<img width="866" height="646" alt="swash-2026-12-05_22:52:28_copy" src="https://github.com/user-attachments/assets/5bf4a2a9-2c4f-4b37-81f4-9a846ac7c510" />
  Click that Green button to unlock Brownie's Portfolio.
